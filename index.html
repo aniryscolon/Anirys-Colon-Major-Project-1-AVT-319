@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Essential Meta -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <h1>Anirys Colón Castillo</h1>
+      <p class="tagline">Video Editor and Photographer</p>
+    </div>
+
+    <!-- Navigation -->
+    <nav aria-label="Main Navigation">
+      <ul id="primary-menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+
+    <!-- About Section -->
+    <section id="about" aria-labelledby="about-heading">
+      <h2 id="about-heading">About Me</h2>
+      <article>
+        <p>Hello! I'm a film editor where I share my passion for bringing narrative stories to life. </p>
+      </article>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Featured Projects</h2>
+
+      <article class="project">
+        <h3>Basketball</h3>
+        <img src="Basketball.png" alt="Screenshot of Project Title" loading="lazy" />
+        <p>I’m a passionate sports photographer and videographer who loves capturing the excitement of my university men’s and women’s basketball games.</p>
+      </article>
+
+      <article class="project">
+        <h3>Portraits
+        </h3>
+        <img src="Isa.png" alt="Screenshot of Another Project" loading="lazy" />
+        <p>My goal is to create timeless images that reflect the personality and joy of each young woman for their special day. </p>
+      </article>
+    </section>
+
+    <article class="project">
+        <h3>Baseball
+        </h3>
+        <img src="Baseball.png" alt="Screenshot of Another Project" loading="lazy" />
+        <p>Featuring my collection of baseball photographs that highlight the dynamic energy and passion of the sport.  </p>
+      </article>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" aria-labelledby="skills-heading">
+      <h2 id="skills-heading">Skills</h2>
+      <ul class="skills-list">
+        <li>Photography</li>
+        <li>Videographers</li>
+        <li>Editing</li>
+      </ul>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact Me</h2>
+      <form action="#" method="POST" novalidate aria-describedby="contact-note">
+
+        <p id="contact-note">Fields marked with * are required.</p>
+
+        <div class="form-group">
+          <label for="name">Name *</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            required
+            aria-required="true"
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email *</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            required
+            aria-required="true"
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message *</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="5"
+            required
+            aria-required="true"
+          ></textarea>
+        </div>
+
+        <button type="submit">Send Message</button>
+
+      </form>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p> @ 2025 Anirys Colón Castillo. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
