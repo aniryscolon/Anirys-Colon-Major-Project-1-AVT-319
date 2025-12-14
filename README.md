@@ -1,4 +1,3 @@
-# Anirys-Colon-Major-Project-3-AVT-319
-For the improvement I did on my portfolio in the area of the structure I fixed the projects section along with accessibility with better alt text, skip link. I polish the text consistency. I’ve added some real portfolio feature such as a “No results found” message and an animate the message fade-in. I’ve also made the portfolio more interactive with small details. 
-
+# Anirys-Colon-Major-Project-1-AVT-319
+Created a professional portfolio for the website quest. I planned my site structure, navigation, and content hierarchy, where I consider how users will navigate my portfolio on touch devices. With this I was able to create detailed wireframes and site architecture documentation. With this website I was able to showcase my photography work where I specializes in sports and portraits.  
 
